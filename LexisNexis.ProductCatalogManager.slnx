@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LexisNexis.ProductCatalogManagementSystem.API/LexisNexis.ProductCatalogManager.Api.csproj" />
+  <Project Path="LexistNexis.ProductCatalogManagementSystem.Web/LexisNexis.ProductCatalogManager.Web.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
